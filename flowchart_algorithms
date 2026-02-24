@@ -1,0 +1,13 @@
+digraph {
+	rankdir=TB size=8
+	E1 [label="Start
+(Km to Miles)" shape=oval]
+	E2 [label="Input kilometers"]
+	E3 [label="miles = kilometers * 0.621371"]
+	E4 [label="Output miles"]
+	E5 [label=End shape=oval]
+	E1 -> E2
+	E2 -> E3
+	E3 -> E4
+	E4 -> E5
+}
